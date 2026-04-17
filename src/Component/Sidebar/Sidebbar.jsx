@@ -2,9 +2,9 @@ import React from 'react';
 import './navborder.css'
 const Sidebbar = () => {
     return (
-        <div>
+        <div className='nav-border'>
             <aside>
-                <nav className='nav-border'>
+                <nav >
                     <p>Side Nav - 1</p>
                     <p>Side Nav - 1</p>
                     <p>Side Nav - 1</p>

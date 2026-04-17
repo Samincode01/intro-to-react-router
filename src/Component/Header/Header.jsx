@@ -1,16 +1,18 @@
 import React from 'react';
-import { Link } from 'react-router';
+import { Link, NavLink } from 'react-router';
 
 const Header = () => {
     return (
         <div>
             <h1>This is header</h1>
-            <div className='links'>
-                <Link to="/">Home</Link>
-                <Link to="/mobiles">Mobile</Link>
-                <Link to="/laptops">Laptop</Link>
-                <Link to="/home"></Link>
-            </div>
+            <nav className='links'>
+                <NavLink to="/">Home</NavLink>
+                <NavLink to="/mobiles">Mobile</NavLink>
+                <NavLink to="/laptops">Laptop</NavLink>
+                <NavLink to="/users">Users</NavLink>
+                <NavLink to="/users2">Users2</NavLink>
+                
+            </nav>
         </div>
     );
 };

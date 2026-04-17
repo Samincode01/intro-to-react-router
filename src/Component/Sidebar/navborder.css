@@ -1,4 +1,5 @@
-.navborder{
-    border: 1px green;
+.nav-border{
+    margin-top: 15px;
+    border: 1px solid green;
     padding: 15px;
 }
